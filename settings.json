@@ -1,0 +1,11 @@
+{
+    "target_url": "https://www.bizno.net/",
+    "selectors": {
+        "search_url": "https://www.bizno.net/?query={query}",
+        "result_class": "body"
+    },
+    "delays": {
+        "min": 1.5,
+        "max": 3.5
+    }
+}
